@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/vergissberlin/railwayapp-postgresql/compare/v0.3.0...v0.3.1) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update postgres docker images ([#17](https://github.com/vergissberlin/railwayapp-postgresql/issues/17)) ([282cd36](https://github.com/vergissberlin/railwayapp-postgresql/commit/282cd363ee99786ec3d21961b450322c8fcc907d))
+
 ## [0.3.0](https://github.com/vergissberlin/railwayapp-postgresql/compare/v0.2.0...v0.3.0) (2026-10-28)
 
 
